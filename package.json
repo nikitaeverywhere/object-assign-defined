@@ -1,6 +1,6 @@
 {
   "name": "object-assign-defined",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A simple module that works exactly as Object.assign, but skips assigning undefined values.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -12,7 +12,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ZitRos/object-assign-defined.git"
+    "url": "git+https://github.com/nikitaeverywhere/object-assign-defined.git"
   },
   "keywords": [
     "javascript",
@@ -24,14 +24,14 @@
     "undefined"
   ],
   "author": {
-    "name": "ZitRo",
-    "url": "nikita.tk"
+    "name": "nikitaeverywhere",
+    "url": "https://nikitaeverywhere.com"
   },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/ZitRos/object-assign-defined/issues"
+    "url": "https://github.com/nikitaeverywhere/object-assign-defined/issues"
   },
-  "homepage": "https://github.com/ZitRos/object-assign-defined#readme",
+  "homepage": "https://github.com/nikitaeverywhere/object-assign-defined#readme",
   "devDependencies": {
     "ava": "^0.19.1",
     "deep-is": "^0.1.3"
